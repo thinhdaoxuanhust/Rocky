@@ -1,0 +1,23 @@
+{
+  "name": "Money in my pocket",
+  "short_name": "Money in my pocket",
+  "description": "Money in my pocket - Quản lý thu chi và kế hoạch tài chính gia đình 2026-2027",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0f172a",
+  "theme_color": "#1e3a8a",
+  "icons": [
+    {
+      "src": "https://drive.google.com/thumbnail?id=1bc3_-FOMDhaVcfNn5R2wesPVlEGjMRp_",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://drive.google.com/thumbnail?id=17kihLZZLn3HhgFwI_4cZ7YvXWqBVH4BI",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
